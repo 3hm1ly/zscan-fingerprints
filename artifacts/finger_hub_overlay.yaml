@@ -765,6 +765,17 @@
       - (?i)/\+cscoe\+/logon\.html
   vendor: cisco
   product: adaptive-security-appliance-software
+- name: adaptive_security_appliance_software
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>cisco asdm.*?</title>
+  vendor: cisco
+  product: adaptive_security_appliance_software
 - name: adimoney
   protocol: http
   default_port:
@@ -1038,6 +1049,17 @@
       - (?i)afterlogic\ webmail\ pro
   vendor: 00_unknown
   product: afterlogic-webmail
+- name: agent
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>kerberos agent.*?</title>
+  vendor: kerberos-io
+  product: agent
 - name: agilebpm
   protocol: http
   default_port:
@@ -1559,6 +1581,17 @@
       - (?i)/umi\.js"\ html:"@@/devscripts\.js
   vendor: zuiidea
   product: antd-admin
+- name: anubis
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - anubis_challenge
+  vendor: techaro
+  product: anubis
 - name: anwang-wayosac
   protocol: http
   default_port:
@@ -3220,6 +3253,17 @@
       - (?i)bim\ 开发配置与运维控制台
   vendor: 00_unknown
   product: bamboocloud-bim
+- name: bambuddy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>bambuddy.*?</title>
+  vendor: bambuddy
+  product: bambuddy
 - name: bangyong-pm2
   protocol: http
   default_port:
@@ -3528,6 +3572,17 @@
       - (?mi)<title[^>]*>biotime.*?</title>
   vendor: zkteco
   product: biotime
+- name: bird-lgproxy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - forbidden:\ only
+  vendor: xddxdd
+  product: bird-lgproxy
 - name: biscom-delivery-server
   protocol: http
   default_port:
@@ -4838,6 +4893,17 @@
       - (?i)<meta\ name="generator"\ content="chamilo
   vendor: chamilo
   product: chamilo
+- name: chamilo_lms
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>chamilo.*?</title>
+  vendor: chamilo
+  product: chamilo_lms
 - name: changedetection
   protocol: http
   default_port:
@@ -4848,6 +4914,17 @@
       body:
       - (?i)change\ detection
   vendor: changedetection
+  product: changedetection
+- name: changedetection
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>change detection.*?</title>
+  vendor: webtechnologies
   product: changedetection
 - name: changedetection.io
   protocol: http
@@ -6017,6 +6094,17 @@
       - (?i)/_static/
   vendor: coder
   product: code-server
+- name: codechecker
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - favicon:
+      mmh3:
+      - '-1496590341'
+  vendor: ericsson
+  product: codechecker
 - name: codepush-server
   protocol: http
   default_port:
@@ -7110,6 +7198,17 @@
       - (?mi)<title[^>]*>dapr dashboard.*?</title>
   vendor: linuxfoundation
   product: dapr_dashboard
+- name: daptin
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>daptin.*?</title>
+  vendor: daptin
+  product: daptin
 - name: dar-8000-10_firmware
   protocol: http
   default_port:
@@ -7680,6 +7779,17 @@
       - diafan\.cms
   vendor: diafan
   product: diafan
+- name: dialoqbase
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - dialoqbase
+  vendor: n4ze3m
+  product: dialoqbase
 - name: dian-diagnostics
   protocol: http
   default_port:
@@ -8045,6 +8155,17 @@
       - (?i)text:in\ order\ to\ access\ the\ sharecenter
   vendor: dlink
   product: dns-320l
+- name: dnsserver
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>technitium dns server.*?</title>
+  vendor: technitium
+  product: dnsserver
 - name: doccano
   protocol: http
   default_port:
@@ -8410,6 +8531,17 @@
       - drag\-and\-drop\-file\-upload\-for\-elementor\-forms
   vendor: addonsorg
   product: drag-and-drop-file-upload-for-elementor-forms
+- name: dragonfly
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - dragonfly\ console\ is\ the\ front\-end\ console\ of\ dragonfly
+  vendor: linuxfoundation
+  product: dragonfly
 - name: drawio
   protocol: http
   default_port:
@@ -8888,6 +9020,17 @@
       - (?i)<h1\ class="white">云资源管控平台</h1>
   vendor: 00_unknown
   product: easycloud
+- name: easyimages2.0
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - easyimage2\.0
+  vendor: icret
+  product: easyimages2.0
 - name: easypanel
   protocol: http
   default_port:
@@ -10630,6 +10773,17 @@
       - (?i)wp\-file\-manager
   vendor: mndpsingh287
   product: file-manager
+- name: filebrowser
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>file browser.*?</title>
+  vendor: filebrowser
+  product: filebrowser
 - name: filegator
   protocol: http
   default_port:
@@ -10842,6 +10996,17 @@
       - (?mi)<title[^>]*>flexnet.*?</title>
   vendor: flexera
   product: flexnet_publisher
+- name: flow-flow-social-streams
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - flow\-flow\-social\-streams
+  vendor: looks-awesome
+  product: flow-flow-social-streams
 - name: flower-celery-monitoring-tool
   protocol: http
   default_port:
@@ -13719,6 +13884,17 @@
   - regexps:
       body:
       - (?mi)<title[^>]*>homarr.*?</title>
+  vendor: homarr
+  product: homarr
+- name: homarr
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>homarr.*?</title>
   vendor: homarr-labs
   product: homarr
 - name: home-assistant
@@ -13743,6 +13919,17 @@
       - (?mi)<title[^>]*>homebridge.*?</title>
   vendor: homebridge
   product: homebridge-config-ui-x
+- name: homer
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>homer v11.*?</title>
+  vendor: sipcapture
+  product: homer
 - name: honeypot
   protocol: http
   default_port:
@@ -16480,6 +16667,17 @@
       - (?mi)<title[^>]*>juniper web device manager.*?</title>
   vendor: juniper
   product: junos
+- name: jupyter-mcp-server
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - jupyter\-mcp\-server
+  vendor: datalayer
+  product: jupyter-mcp-server
 - name: jupyterhub
   protocol: http
   default_port:
@@ -16907,6 +17105,17 @@
       - (?i)server:\ kfwebserver
   vendor: 00_unknown
   product: keyfocus-webserver
+- name: keyrock
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - idm\ keyrock
+  vendor: fiware
+  product: keyrock
 - name: kibana
   protocol: http
   default_port:
@@ -17249,6 +17458,17 @@
       - (?i)content="kolab
   vendor: 00_unknown
   product: kolab
+- name: kolibri
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>kolibri.*?</title>
+  vendor: learningequality
+  product: kolibri
 - name: kong
   protocol: http
   default_port:
@@ -17383,6 +17603,17 @@
       - '-379154636'
   vendor: kubeview_project
   product: kubeview
+- name: kuboard
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>kuboard.*?</title>
+  vendor: kuboard
+  product: kuboard
 - name: kwcnet-vis
   protocol: http
   default_port:
@@ -17488,6 +17719,17 @@
       - (?i)server:\ labview
   vendor: 00_unknown
   product: labview
+- name: lakefs
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>lakefs.*?</title>
+  vendor: lakefs
+  product: lakefs
 - name: laminas-http
   protocol: http
   default_port:
@@ -17930,6 +18172,17 @@
       - (?i)lemis\.web_app_name
   vendor: 00_unknown
   product: lemis-management-system
+- name: lemmy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - window\.isodata"\ http\.html:"site_res
+  vendor: lemmy
+  product: lemmy
 - name: lenovo-enterprise-network-disk
   protocol: http
   default_port:
@@ -19478,6 +19731,17 @@
       - '(?i)mdaemon\ '
   vendor: 00_unknown
   product: mdaemon-email-server
+- name: mealie
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>mealie.*?</title>
+  vendor: mealie
+  product: mealie
 - name: mechat-irc
   protocol: http
   default_port:
@@ -20062,6 +20326,17 @@
       - (?mi)<title[^>]*>mirth connect administrator.*?</title>
   vendor: nextgen
   product: mirth_connect
+- name: misp
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>users - misp.*?</title>
+  vendor: misp
+  product: misp
 - name: mission-control-application-shield
   protocol: http
   default_port:
@@ -20354,6 +20629,17 @@
       - (?i)document\.title="登录\-摩云视讯"
   vendor: 00_unknown
   product: momeeting-movision
+- name: monailabel
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - monailabel
+  vendor: monai
+  product: monailabel
 - name: mongo-express
   protocol: http
   default_port:
@@ -22506,6 +22792,17 @@
       - (?i)home_obm\.png"\ alt="obm
   vendor: 00_unknown
   product: obm
+- name: obot
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - nanobotdark
+  vendor: obot-platform
+  product: obot
 - name: observium
   protocol: http
   default_port:
@@ -24488,6 +24785,17 @@
       - (?i)href="https://www\.phocassoftware\.com"
   vendor: 00_unknown
   product: phocas
+- name: phoenix
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - arize\ phoenix
+  vendor: arize-ai
+  product: phoenix
 - name: phonix-pacs
   protocol: http
   default_port:
@@ -25399,6 +25707,17 @@
       - (?i)<span\ class='commentout\-pmwikiorg'>
   vendor: 00_unknown
   product: pmwiki
+- name: podinfo
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - stefanprodan/podinfo
+  vendor: stefanprodan
+  product: podinfo
 - name: polaris
   protocol: http
   default_port:
@@ -25638,6 +25957,17 @@
       - (?i)praisonai\ app
   vendor: praison
   product: praisonai
+- name: praisonai-platform
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>praisonai platform.*?</title>
+  vendor: praison
+  product: praisonai-platform
 - name: preamsolutions-inspection-and-modification-information-platform
   protocol: http
   default_port:
@@ -25649,6 +25979,17 @@
       - (?i)action="/gqjx/loginmgr\.do\?method=dologin
   vendor: 00_unknown
   product: preamsolutions-inspection-and-modification-information-platform
+- name: prefect
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>prefect server.*?</title>
+  vendor: prefect
+  product: prefect
 - name: prestashop
   protocol: http
   default_port:
@@ -25950,6 +26291,17 @@
       - (?i)/mpoweb/a/login
   vendor: 00_unknown
   product: publicopinionmonitoringsystem
+- name: pulse_connect_secure
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>pulse connect secure.*?</title>
+  vendor: pulsesecure
+  product: pulse_connect_secure
 - name: pulsesecure-ssl-vpn
   protocol: http
   default_port:
@@ -26699,6 +27051,17 @@
       - '871154672'
   vendor: ruifang-tech
   product: rebuild
+- name: recce
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>recce.*?</title>
+  vendor: datarecce
+  product: recce
 - name: redash
   protocol: http
   default_port:
@@ -27254,6 +27617,17 @@
       - (?i)技术支持：<a\ href="http://www\.rockoa\.com/"
   vendor: 00_unknown
   product: rockoa-oa
+- name: roller
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - apache\ roller\ weblogger
+  vendor: apache
+  product: roller
 - name: rosariosis
   protocol: http
   default_port:
@@ -28417,6 +28791,17 @@
       - (?i)seller\.php\?s=/public/login
   vendor: 00_unknown
   product: seller-狮子鱼管理后台
+- name: semantic_mediawiki
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - powered\ by\ semantic\ mediawiki
+  vendor: semantic-mediawiki
+  product: semantic_mediawiki
 - name: semaphore
   protocol: http
   default_port:
@@ -28440,6 +28825,20 @@
       - (?i)slims
   vendor: slims
   product: senayan_library_management_system
+- name: sensu_go
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - sensu
+    favicon:
+      mmh3:
+      - '-749942143'
+  vendor: sensu
+  product: sensu_go
 - name: sentinel
   protocol: http
   default_port:
@@ -29672,6 +30071,17 @@
       - (?i)content="sonarqube
   vendor: 00_unknown
   product: sonarqube
+- name: sonarr
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>sonarr.*?</title>
+  vendor: sonarr
+  product: sonarr
 - name: sonicwall-ssl-vpn
   protocol: http
   default_port:
@@ -30922,6 +31332,17 @@
       - (?i)content="sympa
   vendor: 00_unknown
   product: sympa-mailing-list-server
+- name: syncope
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>apache syncope.*?</title>
+  vendor: apache
+  product: syncope
 - name: syncserver_s650
   protocol: http
   default_port:
@@ -33046,6 +33467,17 @@
       - (?i)umbraco
   vendor: umbraco
   product: umbraco
+- name: uncanny_automator
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/uncanny\-automator/
+  vendor: uncannyowl
+  product: uncanny_automator
 - name: unifi_network_application
   protocol: http
   default_port:
@@ -33810,6 +34242,17 @@
       - (?i)<center><a\ href=/virtualmin\-password\-recovery/>forgot\ your\ virtualmin\ password\?</a></center>
   vendor: 00_unknown
   product: virtualmin
+- name: virtuemart
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - com_virtuemart
+  vendor: virtuemart
+  product: virtuemart
 - name: visualcomposer
   protocol: http
   default_port:
@@ -33832,6 +34275,17 @@
       - (?i)<!\-\-\ begin\ myconnection\ server\ applet\ \-\->
   vendor: 00_unknown
   product: visualware-myconnection-server
+- name: vite
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /@vite/client
+  vendor: vitejs
+  product: vite
 - name: vitogate_300_firmware
   protocol: http
   default_port:
@@ -34373,6 +34827,17 @@
       - (?i)wago\ ethernet\ web\-based\ management
   vendor: wago
   product: wago
+- name: wallabag
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>wallabag.*?</title>
+  vendor: wallabag
+  product: wallabag
 - name: wantit-erp
   protocol: http
   default_port:
@@ -35842,6 +36307,17 @@
       - (?i)/wp\-content/plugins/wp\-plugin\-crazy\-domains
   vendor: newfold
   product: wp-module-data,bluehost-wordpress-plugin,hostgator,wp-plugin-web,crazy-domains
+- name: wp-recipe-maker
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/wp\-recipe\-maker/
+  vendor: bootstrappers
+  product: wp-recipe-maker
 - name: wp-ticket
   protocol: http
   default_port:
@@ -36272,6 +36748,17 @@
       - (?i)xnstyle\.css
   vendor: 00_unknown
   product: xecurevpn
+- name: xen-orchestra
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>xen orchestra.*?</title>
+  vendor: vatesfr
+  product: xen-orchestra
 - name: xen_orchestra
   protocol: http
   default_port:
