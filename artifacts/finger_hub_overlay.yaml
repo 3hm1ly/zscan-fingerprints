@@ -708,6 +708,17 @@
       - (?i)awnocachebegin__awnocachebegin__awnocachebegin__awnocachebegin__awnocachebegin
   vendor: 00_unknown
   product: activeweb-content-server
+- name: actual
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>actual.*?</title>
+  vendor: actualbudget
+  product: actual
 - name: acunetix-wvs
   protocol: http
   default_port:
@@ -2659,6 +2670,17 @@
   rule:
   - regexps:
       body:
+      - (?mi)<title[^>]*>astrbot.*?</title>
+  vendor: astrbot
+  product: astrbot
+- name: astrbot
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
       - (?i)<title>astrbot
   vendor: soulter
   product: astrbot
@@ -3119,6 +3141,17 @@
       - '-1247684400'
   vendor: axigen
   product: axigen_mobile_webmail
+- name: axis
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - apache\ axis
+  vendor: apache
+  product: axis
 - name: axis2-web
   protocol: http
   default_port:
@@ -4134,6 +4167,17 @@
       - (?i)set\-cookie:\ bt_panel_6
   vendor: 00_unknown
   product: bt-control-pane
+- name: btcpayserver
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>btcpay server.*?</title>
+  vendor: btcpayserver
+  product: btcpayserver
 - name: budibase
   protocol: http
   default_port:
@@ -4413,6 +4457,17 @@
       - (?i)server:\ calibre
   vendor: calibre-ebook
   product: calibre
+- name: calibre-web
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>calibre-web.*?</title>
+  vendor: calibre-web_project
+  product: calibre-web
 - name: callback_widget
   protocol: http
   default_port:
@@ -6962,6 +7017,17 @@
       - (?i)tag_adfo\ dis_wap
   vendor: 00_unknown
   product: cscms
+- name: cszcms
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - csz\ cms
+  vendor: cskaza
+  product: cszcms
 - name: ctop-oa
   protocol: http
   default_port:
@@ -7121,6 +7187,18 @@
       body:
       - (?mi)<title[^>]*>dagu.*?</title>
   vendor: dagu-org
+  product: dagu
+- name: dagu
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - favicon:
+      mmh3:
+      - '-423444574'
+      - '1995100989'
+  vendor: dagu
   product: dagu
 - name: dagu
   protocol: http
@@ -8372,6 +8450,17 @@
       - (?mi)<title[^>]*>dolibarr.*?</title>
   vendor: dolibarr
   product: dolibarr
+- name: dolibarr-erp-crm
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - favicon:
+      mmh3:
+      - '1407809463'
+  vendor: dolibarr
+  product: dolibarr-erp-crm
 - name: dolibarr_erp-crm
   protocol: http
   default_port:
@@ -8736,6 +8825,17 @@
       - (?i)多米
   vendor: 00_unknown
   product: duomicms
+- name: duplicator
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wp\-content/plugins/duplicator/
+  vendor: snapcreek
+  product: duplicator
 - name: dvr
   protocol: http
   default_port:
@@ -9923,6 +10023,17 @@
       - (?i)powered\ by\ espcms
   vendor: 00_unknown
   product: espcms
+- name: espocrm
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - powered\ by\ espocrm
+  vendor: espocrm
+  product: espocrm
 - name: esri-arcgis
   protocol: http
   default_port:
@@ -10649,6 +10760,17 @@
       - (?i)fastbee
   vendor: fastbee
   product: fastbee
+- name: fastx
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>fastx.*?</title>
+  vendor: starnet
+  product: fastx
 - name: fe-oa
   protocol: http
   default_port:
@@ -11040,6 +11162,17 @@
       - (?mi)<title[^>]*>flexpaper.*?</title>
   vendor: flowpaper
   product: flowpaper
+- name: fluentd
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - plugin_category
+  vendor: fluentd
+  product: fluentd
 - name: fluig
   protocol: http
   default_port:
@@ -15004,6 +15137,17 @@
       - (?mi)<title[^>]*>identity services engine.*?</title>
   vendor: cisco
   product: identity_services_engine
+- name: idurar
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - idurar
+  vendor: idurarapp
+  product: idurar
 - name: ieslab-scada
   protocol: http
   default_port:
@@ -15983,6 +16127,17 @@
       - (?i)jasperserver\-pro
   vendor: tibco
   product: jasperreports_library
+- name: jasperreports_server
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>jaspersoft.*?</title>
+  vendor: tibco
+  product: jasperreports_server
 - name: javashop
   protocol: http
   default_port:
@@ -17435,6 +17590,18 @@
       - (?i)/common/loading_simple\.gif
   vendor: 00_unknown
   product: kodcloud-system
+- name: koel
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - window\.koel
+      - (?mi)<title[^>]*>koel.*?</title>
+  vendor: koel
+  product: koel
 - name: koha
   protocol: http
   default_port:
@@ -17526,6 +17693,18 @@
       - (?mi)<title[^>]*>krayin.*?</title>
   vendor: webkul
   product: krayin-laravel-crm
+- name: kroki
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>kroki!.*?</title>
+      - (?mi)<title[^>]*>kroki.*?</title>
+  vendor: yuzutech
+  product: kroki
 - name: kuaipu-m6
   protocol: http
   default_port:
@@ -17942,6 +18121,17 @@
       - (?i)欢迎登录laravel\-admin</p>
   vendor: 00_unknown
   product: laravel-admin
+- name: laravel-crm
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>krayin.*?</title>
+  vendor: krayin
+  product: laravel-crm
 - name: laravel-framework
   protocol: http
   default_port:
@@ -18885,6 +19075,17 @@
       - (?i)<script>var\ maccms=\{"path
   vendor: 00_unknown
   product: maccms
+- name: maccms
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - maccms
+  vendor: maccms
+  product: maccms
 - name: machttp
   protocol: http
   default_port:
@@ -19460,6 +19661,18 @@
       - (?i)www\.oooa\.cn
   vendor: 00_unknown
   product: maop-oa
+- name: mappress
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - mappress\-google\-maps\-for\-wordpress
+      - wp\-content/plugins/mappress\-google\-maps\-for\-wordpress
+  vendor: mappress
+  product: mappress
 - name: marathon
   protocol: http
   default_port:
@@ -20293,6 +20506,17 @@
       - (?i)href="/minio/loader\.css"
   vendor: 00_unknown
   product: minio-browser
+- name: miniorange-2-factor-authentication
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - miniorange\-2\-factor\-authentication
+  vendor: miniorange
+  product: miniorange-2-factor-authentication
 - name: miniorange-oauth-20-server
   protocol: http
   default_port:
@@ -22678,6 +22902,17 @@
       - (?i)title="nucleus"\ href="http://nucleuscms\.org/
   vendor: 00_unknown
   product: nucleus-cms
+- name: nuxeo
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - nuxeo\ platform
+  vendor: nuxeo
+  product: nuxeo
 - name: nuxt
   protocol: http
   default_port:
@@ -23043,6 +23278,17 @@
       - '1199592666'
   vendor: structurizr
   product: on-premises_installation
+- name: one-api
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>one api.*?</title>
+  vendor: songquanpeng
+  product: one-api
 - name: onedev
   protocol: http
   default_port:
@@ -24376,6 +24622,18 @@
       - (?mi)<title[^>]*>parse server".*?</title>
   vendor: parseplatform
   product: parse-server
+- name: parseable
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - parseable\ log\ storage
+      - (?mi)<title[^>]*>parseable.*?</title>
+  vendor: parseablehq
+  product: parseable
 - name: passwordpusher
   protocol: http
   default_port:
@@ -25820,6 +26078,17 @@
       - (?i)content="posterous
   vendor: 00_unknown
   product: posterous
+- name: postie
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wp\-content/plugins/postie
+  vendor: postie
+  product: postie
 - name: postiz
   protocol: http
   default_port:
@@ -26212,6 +26481,17 @@
       - (?i)name="promisecactivex"
   vendor: 00_unknown
   product: promisec-system
+- name: pronamic-pay
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/pronamic
+  vendor: pronamic
+  product: pronamic-pay
 - name: proscan
   protocol: http
   default_port:
@@ -26957,6 +27237,17 @@
   rule:
   - regexps:
       body:
+      - (?mi)<title[^>]*>ray dashboard.*?</title>
+  vendor: anyscale
+  product: ray
+- name: ray
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
       - (?i)ray\ dashboard
     favicon:
       mmh3:
@@ -27480,6 +27771,17 @@
       - /apps/richdocumentscode/
   vendor: collabora
   product: richdocumentscode
+- name: richfaces
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - org\.richfaces
+  vendor: redhat
+  product: richfaces
 - name: richinfo-richmail
   protocol: http
   default_port:
@@ -27747,6 +28049,17 @@
       - (?i)content="ruby\ on\ rails
   vendor: 00_unknown
   product: ruby-on-rails
+- name: rucio
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>rucio.*?</title>
+  vendor: rucio
+  product: rucio
 - name: ruckus-wireless
   protocol: http
   default_port:
@@ -29127,6 +29440,19 @@
       - (?i)href="xmsenv\.exe">系统运行环境
   vendor: 00_unknown
   product: shiji-xms
+- name: shiori
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>login - shiori.*?</title>
+      - (?mi)<title[^>]*>shiori - bookmarks manager" or http.title:"login - shiori.*?</title>
+      - (?mi)<title[^>]*>shiori - bookmarks manager.*?</title>
+  vendor: go-shiori
+  product: shiori
 - name: shokoserver
   protocol: http
   default_port:
@@ -29870,6 +30196,17 @@
       - '(?i)document\.getelementbyid\("upshrink"\)\.src\ =\ smf_images_url\ \+\ '
   vendor: 00_unknown
   product: smf
+- name: smg_gateway_management_software
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>gateway management.*?</title>
+  vendor: synway
+  product: smg_gateway_management_software
 - name: smokeping
   protocol: http
   default_port:
@@ -31638,6 +31975,18 @@
       - (?i)content="nicola\ asuni\ \-\ tecnick\.com\ s\.r\.l\."\ />
   vendor: 00_unknown
   product: tcexam
+- name: tdengine
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - no\ auth\ info\ input
+      - (?mi)<title[^>]*>tdengine.*?</title>
+  vendor: tdengine
+  product: tdengine
 - name: team-board
   protocol: http
   default_port:
@@ -32977,6 +33326,17 @@
       - truebooker\-appointment\-booking
   vendor: truebooker
   product: truebooker-appointment-booking
+- name: trueconf_server
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>trueconf server.*?</title>
+  vendor: trueconf
+  product: trueconf_server
 - name: trunkey-icpsystem
   protocol: http
   default_port:
@@ -33478,6 +33838,17 @@
       - /wp\-content/plugins/uncanny\-automator/
   vendor: uncannyowl
   product: uncanny_automator
+- name: unifi
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - unifi\ os
+  vendor: ubiquiti
+  product: unifi
 - name: unifi_network_application
   protocol: http
   default_port:
@@ -34016,6 +34387,17 @@
       - (?i)vendure
   vendor: vendure-ecommerce
   product: vendure
+- name: veracore
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - v5fmsnet
+  vendor: advantive
+  product: veracore
 - name: veritas-netbackup
   protocol: http
   default_port:
@@ -34531,6 +34913,17 @@
       - (?i)server:\ vnc\ server\ enterprise\ edition
   vendor: 00_unknown
   product: vnc-enterprise-
+- name: voila
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - voila/templates/
+  vendor: voila-dashboards
+  product: voila
 - name: voipmonitor
   protocol: http
   default_port:
@@ -34952,6 +35345,17 @@
       - (?mi)<title[^>]*>wazuh.*?</title>
   vendor: wazuh
   product: wazuh
+- name: wcfm-membership
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wc\-multivendor\-membership
+  vendor: wclovers
+  product: wcfm-membership
 - name: wdlinux-wdcpsystem
   protocol: http
   default_port:
@@ -35490,6 +35894,17 @@
       - (?i)wework_admin\.normal_layout
   vendor: tencent
   product: wechat
+- name: wegia
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>wegia.*?</title>
+  vendor: wegia
+  product: wegia
 - name: wegia
   protocol: http
   default_port:
@@ -36263,6 +36678,17 @@
       - /wp\-content/plugins/wp\-booking\-system/
   vendor: wpbookingsystem
   product: wp-booking-system
+- name: wp-directory-kit
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wpdirectorykit
+  vendor: wpdirectorykit
+  product: wp-directory-kit
 - name: wp-google-map-gold
   protocol: http
   default_port:
@@ -36318,6 +36744,17 @@
       - /wp\-content/plugins/wp\-recipe\-maker/
   vendor: bootstrappers
   product: wp-recipe-maker
+- name: wp-rocket
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - rocket_beacon_data
+  vendor: wp-media
+  product: wp-rocket
 - name: wp-ticket
   protocol: http
   default_port:
@@ -36451,6 +36888,17 @@
       - (?i)wpforms\-uploader
   vendor: awesome-motive
   product: wpforms
+- name: wpguppy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wp\-content/plugins/wpguppy\-lite
+  vendor: amentotech
+  product: wpguppy
 - name: wpmobile.app
   protocol: http
   default_port:
