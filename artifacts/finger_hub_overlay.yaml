@@ -535,6 +535,17 @@
       - (?mi)<title[^>]*>tenda wifi.*?</title>
   vendor: tenda
   product: ac15_firmware
+- name: academy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/academy/
+  vendor: academylms
+  product: academy
 - name: academy_learning_management_system
   protocol: http
   default_port:
@@ -1185,6 +1196,18 @@
       - (?i)src="/ajenti:static/
   vendor: 00_unknown
   product: ajenti-server-admin-panel
+- name: ak-sm_800a
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - ak\-sm\ 800a
+      - danfoss
+  vendor: danfoss
+  product: ak-sm_800a
 - name: akiva-webboard
   protocol: http
   default_port:
@@ -4027,6 +4050,17 @@
       - (?i)booklyl10nglobal
   vendor: bookly
   product: bookly-responsive-appointment-booking-tool
+- name: bookstack
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - bookstack
+  vendor: bookstackapp
+  product: bookstack
 - name: boss-mini
   protocol: http
   default_port:
@@ -11998,6 +12032,17 @@
       - (?mi)<title[^>]*>geowebserver.*?</title>
   vendor: geovision
   product: geowebserver
+- name: gerapy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>gerapy.*?</title>
+  vendor: gerapy
+  product: gerapy
 - name: gerpgo-erp
   protocol: http
   default_port:
@@ -13365,6 +13410,17 @@
       - (?i)type="hidden"\ id="app\.index\.configsuclogin
   vendor: 00_unknown
   product: haoshitong-cloud-conference
+- name: haproxy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - statistics\ report\ for\ haproxy
+  vendor: haproxy
+  product: haproxy
 - name: haproxy-report
   protocol: http
   default_port:
@@ -16679,6 +16735,17 @@
       - (?i)odoo
   vendor: jquery-bbq_project
   product: jquery-bbq
+- name: jreport
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - jreport
+  vendor: insightsoftware
+  product: jreport
 - name: jsf
   protocol: http
   default_port:
@@ -18050,6 +18117,17 @@
       - '1727196746'
   vendor: langflow
   product: langflow
+- name: language_server_protocol_integration
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>jupyterlab.*?</title>
+  vendor: jupyter
+  product: language_server_protocol_integration
 - name: lanmp
   protocol: http
   default_port:
@@ -21026,6 +21104,17 @@
       - '702863115'
   vendor: moosocial
   product: moostore
+- name: mopidy
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - mopidy
+  vendor: mopidy
+  product: mopidy
 - name: moticdsm
   protocol: http
   default_port:
@@ -21260,6 +21349,17 @@
       - (?mi)<title[^>]*>netis router.*?</title>
   vendor: netis-systems
   product: mw5360_firmware
+- name: my-calendar
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/my\-calendar
+  vendor: my-calendar
+  product: my-calendar
 - name: my_cloud_wdbctl0020hwt_firmware
   protocol: http
   default_port:
@@ -21308,6 +21408,17 @@
       - (?i)powered\ by\ my\ little\ forum
   vendor: 00_unknown
   product: mylittleforum
+- name: mymangadb
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - mymangadb
+  vendor: fabianrolfmatthiasnoll
+  product: mymangadb
 - name: myre-php
   protocol: http
   default_port:
@@ -21889,6 +22000,18 @@
       - (?i)href="nqadmin\.php
   vendor: 00_unknown
   product: netquery
+- name: netscaler_adc
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>citrix gateway.*?</title>
+      - (?mi)<title[^>]*>netscaler gateway.*?</title>
+  vendor: citrix
+  product: netscaler_adc
 - name: netscaler_application_delivery_controller
   protocol: http
   default_port:
@@ -22382,6 +22505,29 @@
       - (?i)<title>nginxwebui</title>
   vendor: 00_unknown
   product: nginx-webui
+- name: nginxwebui
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - nginxwebui
+  vendor: cym1102
+  product: nginxwebui
+- name: nicegui
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /_nicegui/
+      - leaflet
+  vendor: zauberzeug
+  product: nicegui
 - name: nifi
   protocol: http
   default_port:
@@ -22631,6 +22777,17 @@
       - (?i)managementzonename
   vendor: 00_unknown
   product: novell-zenworks
+- name: novi_survey
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - novisurvey
+  vendor: novisurvey
+  product: novi_survey
 - name: novnc
   protocol: http
   default_port:
@@ -23005,6 +23162,17 @@
       - (?mi)<title[^>]*>neterbit nw-431f.*?</title>
   vendor: neterbit
   product: nw-431f
+- name: nzbget
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - nzbget
+  vendor: nzbget
+  product: nzbget
 - name: o2oa
   protocol: http
   default_port:
@@ -23349,6 +23517,18 @@
       - (?i)content="online\ grades
   vendor: 00_unknown
   product: online-grades
+- name: onlyoffice
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - __viewstate
+      - onlyoffice
+  vendor: onlyoffice
+  product: onlyoffice
 - name: onminutes-crm
   protocol: http
   default_port:
@@ -23545,6 +23725,17 @@
       - (?mi)<title[^>]*>openchamber.*?</title>
   vendor: openchamber
   product: openchamber
+- name: opencloud
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>opencloud.*?</title>
+  vendor: opencloud-eu
+  product: opencloud
 - name: opencms
   protocol: http
   default_port:
@@ -25766,6 +25957,17 @@
       - (?i)/admin/css/images/pineapp\.ico
   vendor: 00_unknown
   product: pineapp
+- name: pingidm
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - openidm
+  vendor: pingidentity
+  product: pingidm
 - name: pinpoint
   protocol: http
   default_port:
@@ -31471,6 +31673,17 @@
       - (?i)content="北京国信安邮科技有限公司
   vendor: 00_unknown
   product: suremail
+- name: surerank
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - surerank\-schema
+  vendor: brainstormforce
+  product: surerank
 - name: suyaxing-campus-management-system
   protocol: http
   default_port:
@@ -32300,6 +32513,20 @@
       - /wp\-content/plugins/the\-grid/
   vendor: theme-one
   product: the-grid
+- name: thehive
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>thehive.*?</title>
+    favicon:
+      mmh3:
+      - '-1522447915'
+  vendor: strangebee
+  product: thehive
 - name: thehostingtool
   protocol: http
   default_port:
@@ -32346,6 +32573,17 @@
       - (?mi)<title[^>]*>thinfinity virtualui.*?</title>
   vendor: cybelesoft
   product: thinfinity_virtualui
+- name: thingsboard
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - thingsboard
+  vendor: thingsboard
+  product: thingsboard
 - name: thinkadmin
   protocol: http
   default_port:
@@ -33464,6 +33702,19 @@
       - (?i)href="/twcms/theme/default/css/global\.css"
   vendor: 00_unknown
   product: twcms
+- name: twisted
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - python
+      - twisted
+      - twisted'\ html:"python
+  vendor: twisted
+  product: twisted
 - name: twonkyserver
   protocol: http
   default_port:
@@ -35297,6 +35548,17 @@
       - (?i)welcome\.cgi\?p=logo\&signinid=url_default
   vendor: 00_unknown
   product: waterssslvpn
+- name: wavelog
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wavelog
+  vendor: wavelog
+  product: wavelog
 - name: wavetop-days
   protocol: http
   default_port:
@@ -36755,6 +37017,18 @@
       - rocket_beacon_data
   vendor: wp-media
   product: wp-rocket
+- name: wp-staging
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wpstg\-pass
+      - wpstg\-submit
+  vendor: developer
+  product: wp-staging
 - name: wp-ticket
   protocol: http
   default_port:
@@ -38583,6 +38857,18 @@
       - (?i)<base\ href="/zipkin/">
   vendor: 00_unknown
   product: zipkin
+- name: zitadel
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - x\-zitadel
+      - (?mi)<title[^>]*>zitadel.*?</title>
+  vendor: zitadel
+  product: zitadel
 - name: zizhujianzhan
   protocol: http
   default_port:
@@ -38716,6 +39002,17 @@
       - (?i)style/default/frui\.css
   vendor: 00_unknown
   product: zonghousc-system
+- name: zoom
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/video\-conferencing\-with\-zoom\-api
+  vendor: mattermost
+  product: zoom
 - name: zoom-search-engine
   protocol: http
   default_port:
