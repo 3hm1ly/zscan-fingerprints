@@ -2817,6 +2817,17 @@
       - (?i)atomcms
   vendor: thedigitalcraft
   product: atomcms
+- name: atomic-server
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - atomicdata\.dev
+  vendor: ontola
+  product: atomic-server
 - name: atutor
   protocol: http
   default_port:
@@ -3254,6 +3265,17 @@
       - backdrop\ cms
   vendor: backdropcms
   product: backdrop_cms
+- name: backwpup
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - /wp\-content/plugins/backwpup/
+  vendor: inpsyde
+  product: backwpup
 - name: bad-debt-management-system
   protocol: http
   default_port:
@@ -6854,6 +6876,17 @@
       - ac08a66b033430e3034e395cc9f04533
   vendor: 00_unknown
   product: coreshop
+- name: corteza
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - corteza\ doesn't\ work\ properly\ without\ javascript\ enabled
+  vendor: cortezaproject
+  product: corteza
 - name: couchbase
   protocol: http
   default_port:
@@ -7178,6 +7211,17 @@
       - (?i)src="/login/cwp_theme/original/img/new_logo_small\.png"
   vendor: 00_unknown
   product: cwp-controlpanel
+- name: cxf
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - apache\ cxf
+  vendor: apache
+  product: cxf
 - name: cyberpanel
   protocol: http
   default_port:
@@ -9257,6 +9301,19 @@
       - (?i)class='btn\ btn\-ebrigade\ btn\-lg'
   vendor: 00_unknown
   product: ebrigade-erp
+- name: ebs
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - e\-business
+      - oa_html
+      - oa_html"\ http\.html:"e\-business
+  vendor: oracle
+  product: ebs
 - name: ecash-system
   protocol: http
   default_port:
@@ -10861,6 +10918,18 @@
       - (?mi)<title[^>]*>fastx.*?</title>
   vendor: starnet
   product: fastx
+- name: faveo-helpdesk
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - faveo
+      - lb\-faveo
+  vendor: faveosuite
+  product: faveo-helpdesk
 - name: fe-oa
   protocol: http
   default_port:
@@ -19181,6 +19250,17 @@
       - (?i)png"\ alt="lucee">
   vendor: lucee
   product: lucee
+- name: lucee_server
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>lucee.*?</title>
+  vendor: lucee
+  product: lucee_server
 - name: luci
   protocol: http
   default_port:
@@ -20167,6 +20247,17 @@
       - (?i)harman\ media\ suite
   vendor: harman
   product: media-suite
+- name: mediawiki-externaldata
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - powered\ by\ mediawiki
+  vendor: wikimediafoundation
+  product: mediawiki-externaldata
 - name: meetingplaza
   protocol: http
   default_port:
@@ -23193,6 +23284,17 @@
       - (?i)title="nucleus"\ href="http://nucleuscms\.org/
   vendor: 00_unknown
   product: nucleus-cms
+- name: nukeviet
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - nukeviet
+  vendor: nukeviet
+  product: nukeviet
 - name: nuxeo
   protocol: http
   default_port:
@@ -26802,6 +26904,17 @@
       - (?i)server:\ profense
   vendor: 00_unknown
   product: profense-firewall
+- name: profile-builder
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - wp\-content/plugins/profile\-builder
+  vendor: cozmoslabs
+  product: profile-builder
 - name: profilepress
   protocol: http
   default_port:
@@ -28322,6 +28435,17 @@
       - (?i)技术支持：<a\ href="http://www\.rockoa\.com/"
   vendor: 00_unknown
   product: rockoa-oa
+- name: rojo
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - (?mi)<title[^>]*>rojo live server.*?</title>
+  vendor: rojo-rbx
+  product: rojo
 - name: roller
   protocol: http
   default_port:
@@ -37082,6 +37206,17 @@
       - (?i)woocommerce\-request\-a\-quote
   vendor: addify
   product: woocommerce-request-a-quote
+- name: woocommerce-sendinblue-newsletter-subscription
+  protocol: http
+  default_port:
+  - 80
+  - 443
+  rule:
+  - regexps:
+      body:
+      - woocommerce\-sendinblue
+  vendor: brevo
+  product: woocommerce-sendinblue-newsletter-subscription
 - name: woocommerce_ultimate_gift_card
   protocol: http
   default_port:
